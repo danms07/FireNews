@@ -1,0 +1,26 @@
+{
+    "users":{
+        "123":{
+            "name": "David",
+            "lastName": "Bowie",
+            "profiles":{
+                "aasdf":"123",
+                "gfgdf":"456"           
+            }
+        }
+    },
+
+    "data":{
+        "123":{
+            "aasdf":{
+                "key1":"value1",
+                "key2":"value2"
+            },
+            "gfgdf":{
+                "key1":"value1",
+                "key2":"value2"
+            }
+        },
+        "456":{}
+    }
+}
